@@ -1,0 +1,100 @@
+body {
+    height: 100%;
+    margin: 0;
+    height: 100vh;
+    border: 2.5px solid black; 
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.pg-main {
+    background-color: #FAEDB7;
+    justify-content: left;
+
+}
+.pg-title {
+    font-size: 6rem;
+    text-align: left;
+    line-height: 15px;
+}
+.pg-paragraph-1 {
+    font-size: 5rem;
+    text-align: left;
+    font-style: italic;
+}
+
+.pg-paragraph-2 {
+    font-size: 5rem;
+    text-align: left;
+    font-style: italic;
+}
+
+.pg-paragraph-3 {
+    font-size: 5rem;
+    text-align: left;
+    font-style: italic;
+}
+
+.sign {
+    font-size: 2rem;
+    font-style: italic;
+    text-align: right;
+
+}
+
+.button1 {
+    transform: translate(980px, -600px);
+    border-radius: 100px;
+    width: 150px;
+    height: 150px;
+}
+
+.button2 {
+    transform:  translate(990px, -600px);
+    border-radius: 100px;
+    width: 150px;
+    height: 150px;
+}
+
+.button3 {
+    transform: translate(750px, -450px);
+    border-radius: 100px;
+    width: 150px;
+    height: 150px;
+}
+
+.hover-text {
+    font-size: 1.5rem;
+    font-style: oblique;
+    transform: translate(950px, -80px);
+}
+
+.button-grp {
+  position: absolute;
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+.button-grp img {
+  width: 150px;
+  height: 150px;
+  border-radius: 100px;
+  transition: transform 0.5s ease, box-shadow 0.4s ease;
+}
+
+.button-grp:hover .button1 {
+    transform: translate(980px, -600px) scale(1.2);
+    box-shadow: 0 0 25px rgba(255, 180, 0, 0.7);
+}
+
+.button-grp:hover .button2 {
+    transform:  translate(990px, -600px) scale(1.2);
+    box-shadow: 0 0 25px rgba(255, 180, 0, 0.7);
+}
+
+.button-grp:hover .button3 {
+    transform: translate(750px, -450px) scale(1.2);
+    box-shadow: 0 0 25px rgba(255, 180, 0, 0.7);
+}
